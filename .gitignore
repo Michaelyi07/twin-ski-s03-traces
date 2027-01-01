@@ -1,0 +1,7 @@
+/evidence/
+/solution_text.txt
+/_gate_evidence/
+__pycache__/
+evidence/submit_*.py
+solution_text.txt
+*.precheck_bak_*.docx

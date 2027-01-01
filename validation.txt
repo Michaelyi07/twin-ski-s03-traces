@@ -1,0 +1,7 @@
+Windows-10-10.0.19045-SP0 3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]
+2027-01-01T09:45:00.882922+08:00 python -B verify.py ../ffprobe.exe 0
+frames 286 events 78 last_pts_ms 22404 max_draw_delay_ms 83.5
+bridge speeds 8 10 7 7 | FAST FAST MISS CLEAR | all video markers match
+  exit 0
+2027-01-01T09:45:04.598318+08:00 python -B verify.py ../ffprobe.exe 5
+ ['AssertionError: event index drift'] exit 1

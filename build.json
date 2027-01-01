@@ -1,0 +1,12 @@
+{
+  "build": "9154f1a104a5d8224b510d5961d449548a65dfad2d0c772b56c22bd9e487f169",
+  "chrome": "159.0.8154.113",
+  "node": "v22.23.1",
+  "date": "2027-01-01T09:44:08.678900+08:00",
+  "width": 420,
+  "height": 840,
+  "dpr": 1,
+  "maxTouchPoints": 5,
+  "version": "1.0.0",
+  "scene": "S03"
+}
